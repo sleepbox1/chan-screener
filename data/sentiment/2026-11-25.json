@@ -1,0 +1,21 @@
+{
+ "date": "2026-11-25",
+ "level": "neutral",
+ "level_cn": "中性",
+ "score": -2,
+ "advice": "情绪一般：只做高评分（≥75）且双级别共振的标的，控制单笔仓位，不追高。",
+ "metrics": {
+  "zt": 51,
+  "dt": 43,
+  "broken": 30,
+  "seal": 0.63,
+  "max_lbc": 5,
+  "prev_premium": -0.51,
+  "prev_date": "2026-11-24",
+  "index_above_ma20": null,
+  "index_dev": null
+ },
+ "missing": [
+  "指数20日线"
+ ]
+}
