@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-02",
+ "level": "attack",
+ "level_cn": "进攻",
+ "score": 5,
+ "advice": "赚钱效应回暖：可按评分正常排序参与，优先双级别共振 + 资金流入的标的。",
+ "metrics": {
+  "zt": 68,
+  "dt": 0,
+  "broken": 27,
+  "seal": 0.716,
+  "max_lbc": 5,
+  "prev_premium": 1.66,
+  "prev_date": "2026-12-01",
+  "index_above_ma20": true,
+  "index_dev": 1.45
+ },
+ "missing": []
+}
