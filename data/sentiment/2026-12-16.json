@@ -1,19 +1,21 @@
 {
  "date": "2026-12-16",
- "level": "neutral",
- "level_cn": "中性",
- "score": 1,
- "advice": "情绪一般：只做高评分（≥75）且双级别共振的标的，控制单笔仓位，不追高。",
+ "level": "shrink",
+ "level_cn": "收缩",
+ "score": -3,
+ "advice": "亏钱效应明显：建议轻仓或空仓观望，等涨停家数回升、昨日涨停转正再考虑进场。",
  "metrics": {
-  "zt": 28,
-  "dt": 13,
-  "broken": 17,
-  "seal": 0.622,
+  "zt": 32,
+  "dt": 25,
+  "broken": 21,
+  "seal": 0.604,
   "max_lbc": 3,
-  "prev_premium": 2.24,
+  "prev_premium": 1.14,
   "prev_date": "2026-12-15",
-  "index_above_ma20": true,
-  "index_dev": 0.08
+  "index_above_ma20": null,
+  "index_dev": null
  },
- "missing": []
+ "missing": [
+  "指数20日线"
+ ]
 }
