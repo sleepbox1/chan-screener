@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-28",
+ "level": "shrink",
+ "level_cn": "收缩",
+ "score": -5,
+ "advice": "亏钱效应明显：建议轻仓或空仓观望，等涨停家数回升、昨日涨停转正再考虑进场。",
+ "metrics": {
+  "zt": 44,
+  "dt": 46,
+  "broken": 16,
+  "seal": 0.733,
+  "max_lbc": 3,
+  "prev_premium": -0.03,
+  "prev_date": "2026-12-25",
+  "index_above_ma20": false,
+  "index_dev": -2.27
+ },
+ "missing": []
+}
